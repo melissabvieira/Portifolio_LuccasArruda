@@ -90,7 +90,7 @@ const updateProgress = () => {
 window.addEventListener("scroll", updateProgress, { passive: true });
 updateProgress();
 
-const revealTargets = document.querySelectorAll(".section-heading, .about-prose, .about-map, .role-card, .tech-card, .git-experience, .leadership-card, .project-card, .differentiator-list");
+const revealTargets = document.querySelectorAll(".section-heading, .about-prose, .about-map, .role-card, .tech-card, .git-experience, .leadership-card, .differentiator-list");
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
